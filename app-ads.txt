@@ -1,0 +1,43 @@
+Vistora – Themes & Widgets
+
+Privacy Policy
+Last updated November 30, 2026
+
+This policy applies to the Android app Vistora – Themes & Widgets (com.vistora.icons.widgets). It explains the data the app and its service partners handle and the choices available to you.
+
+Weather widget and background location
+When you set up the weather widget and grant location permission, Vistora accesses your device location to show local conditions and forecasts. This can include precise latitude and longitude. If you grant Allow all the time, Vistora can access your location in the background, including when the app is closed or you are using another app, so the weather widget on your home screen can refresh.
+
+Vistora sends the coordinates over HTTPS to the weather service at api.themer-iconwidgets.com to request a forecast. The weather request also carries the technical information described below. Vistora can use Android’s location and geocoding services to obtain location and resolve coordinates to a place. Vistora saves the latest coordinates and forecast on your device. The widget can reuse the last saved coordinates for a weather request when a new location is unavailable.
+
+You can skip the weather widget and use other features without granting location permission. To change access to your device location, open Android Settings → Apps → Vistora → Permissions → Location. Remove the widget to stop its scheduled home-screen updates. To remove the saved weather coordinates and forecast from your device, clear Vistora’s app storage. Clearing app storage also removes local settings and customizations.
+
+Information collected and how it is used
+Content and weather requests. The content service at backend-wallpaper.kika-backend.com and the weather service receive information needed to fulfill requests. This includes a hashed Android identifier, app and Android version information, device manufacturer, language and regional settings, and ordinary network information such as your IP address. The content service uses requests to deliver themes, wallpapers, icons, widgets, and related assets. The weather service uses coordinates to return local weather.
+Device and installation identifiers. Vistora and its SDKs may process the Android advertising ID where available, identifiers for the app installation or instance, and other SDK identifiers. These support app configuration, ad delivery and measurement, analytics, attribution, and fraud prevention.
+Approximate location. Services such as AppsFlyer and advertising partners can infer your country, region, or city from your IP address. This can happen independently of the Android permission for the weather widget. Depending on applicable permissions, consent, and partner settings, ad SDKs may also process location signals for ad delivery and measurement.
+App activity and ad measurement. Analytics, attribution, and advertising services may receive app opens, interactions, install or campaign information from Google Play, ad requests, impressions, clicks, completed ads, reward events, and ad revenue information. These events help measure use of the app, evaluate campaigns and ads, and identify invalid activity.
+Diagnostics and other performance data. SDKs may process information such as device and network characteristics, app launch and ad load timing, and ad load or playback errors to diagnose problems, measure performance, and help prevent fraud.
+Support messages. If you email us, we receive your email address, message, and any attachments you send. We use them to respond to your request.
+Who receives data
+Content delivery services receive content requests, and the weather service receives the location and technical data described above. AppLovin MAX and mediated advertising partners can receive identifiers, ad events, diagnostics, network information, and location signals according to the active integration and your privacy choices.
+
+Ads and mediation. Integrated partners include AppLovin, Google AdMob and Ad Manager, DT Exchange (Fyber), Unity LevelPlay (ironSource), Unity Ads, Liftoff Monetize (Vungle), Meta Audience Network, Mintegral, Pangle (ByteDance), BidMachine, InMobi, Moloco, Bigo Ads, and Yandex Ads. Yandex Ads includes AppMetrica components. The partners involved in a particular request depend on which networks are active. AppLovin Privacy Policy · AppLovin Partners · Google partner services
+Attribution. AppsFlyer processes install and campaign information, device identifiers, approximate location inferred from IP, ad events, and revenue measurements to attribute installs, report performance, and help detect fraud. AppsFlyer Services Privacy Policy
+Analytics, configuration, and consent. Google Firebase Analytics processes app and ad events and app-instance information for measurement. Firebase Remote Config and Firebase Installations use installation and technical information to deliver settings. The Google User Messaging Platform manages ad privacy choices where applicable. Firebase privacy information · Google Privacy Policy
+Photos, screen capture, and accessibility
+Vistora uses photos you select to create and display customized content such as photo widgets, icons, or collages on your device. Some photo widgets read the selected photo’s date and embedded coordinates, if present. Vistora can pass those coordinates to Android’s geocoding service to obtain a place label for the widget.
+
+When you start screen capture from Control Center and approve the Android prompt, Vistora saves the resulting screenshot or recording to your device. You can manage or share these files from your device.
+
+If you enable Vistora’s Android Accessibility service, it supports Control Center interactions and actions you invoke on your device. You can turn it off in Android’s Accessibility settings.
+
+Security, retention, and deletion
+Vistora uses HTTPS for its content and weather API requests. The most recent weather result and coordinates are cached locally until replaced or removed. Content and weather services process request data on their servers. Information processed by analytics, attribution, and advertising partners is subject to the retention and deletion practices described in their privacy notices. Information provided for support is kept for handling and following up on your request.
+
+To ask about retention or request access, correction, or deletion of personal data, email vietnq308@gmail.com. Include the app name and a brief description of your request. We review requests and work with relevant service providers as applicable.
+
+Advertising choices and contact
+When available, Settings → Ad Privacy Options lets you review or change your advertising consent choices. Android settings also let you manage or delete the advertising ID on supported devices.
+
+For questions about this policy or your data in Vistora, contact vietnq308@gmail.com. We publish updates to this policy on this page and revise the date above.
