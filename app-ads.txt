@@ -3355,3 +3355,4 @@ zmaticoo.com,5135224,RESELLER
 zmaticoo.com,5135302,RESELLER
 zoomd.com,88478941,RESELLER
 bigo.sg,zu7330lqzt,DIRECT
+bigo.sg,zu7330lqzt,DIRECT
